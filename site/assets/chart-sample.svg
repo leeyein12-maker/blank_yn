@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" preserveAspectRatio="xMidYMid meet">
+  <rect width="100%" height="100%" fill="#07121a" rx="14" />
+  <g transform="translate(48,40)">
+    <rect x="0" y="0" width="704" height="392" rx="12" fill="#071a28"/>
+    <polyline fill="none" stroke="#6dd3ff" stroke-width="6" points="20,320 80,260 140,200 200,220 260,170 320,190 380,130 440,150 500,100 560,130 620,90 680,120" />
+    <g fill="#0b1220" stroke="#0c2532">
+      <circle cx="80" cy="260" r="8" fill="#79f2c0"/>
+    </g>
+    <g font-size="12" fill="#9ba7b4" opacity="0.9" transform="translate(0,360)">
+      <text x="0" y="0">Jan</text>
+      <text x="60" y="0">Feb</text>
+      <text x="120" y="0">Mar</text>
+      <text x="180" y="0">Apr</text>
+      <text x="240" y="0">May</text>
+      <text x="300" y="0">Jun</text>
+      <text x="360" y="0">Jul</text>
+      <text x="420" y="0">Aug</text>
+      <text x="480" y="0">Sep</text>
+      <text x="540" y="0">Oct</text>
+      <text x="600" y="0">Nov</text>
+      <text x="660" y="0">Dec</text>
+    </g>
+  </g>
+</svg>
